@@ -1,23 +1,44 @@
 {
-  "checkedAt": "2026-12-01T10:28:46+09:00",
+  "checkedAt": "2027-01-01T09:50:04+09:00",
   "timezone": "Asia/Seoul",
-  "totalRecords": 32,
-  "reachable": 32,
+  "totalRecords": 35,
+  "reachable": 34,
   "errors": 0,
   "missingCounts": {
-    "이용인 정원": 32,
-    "이용인 현원": 32,
-    "종사자 정원": 32,
-    "종사자 현원": 32,
-    "담당팀 연락처": 25
+    "이용인 정원": 35,
+    "이용인 현원": 35,
+    "종사자 정원": 35,
+    "종사자 현원": 35,
+    "담당팀 연락처": 28
   },
   "note": "공식 근거 링크 접속 및 누락 항목을 자동 점검했습니다. 숫자와 연락처는 원문에서 기관·기준일·항목을 확정 검증하기 전에는 자동 변경하지 않습니다.",
   "changes": [
+    {
+      "id": "seoul-001",
+      "name": "서울시립발달장애인복지관",
+      "type": "24시간형",
+      "sourceUrl": "https://www.broso.or.kr/seoul/hp/svc/selectAgencySeach.do?pageIndex=30",
+      "reason": "공식 출처 페이지 변경 감지; 기관별 항목 확인 필요"
+    },
     {
       "id": "seoul-002",
       "name": "서울시립발달장애인복지관",
       "type": "주간 그룹 1:1",
       "sourceUrl": "https://www.broso.or.kr/hp/svc/selectAgencySeach.do?pageIndex=219",
+      "reason": "공식 출처 페이지 변경 감지; 기관별 항목 확인 필요"
+    },
+    {
+      "id": "seoul-003",
+      "name": "사회복지법인 엔젤스헤이븐 최중증발달장애인통합돌봄센터",
+      "type": "24시간형",
+      "sourceUrl": "https://www.broso.or.kr/seoul/hp/svc/selectAgencySeach.do?pageIndex=30",
+      "reason": "공식 출처 페이지 변경 감지; 기관별 항목 확인 필요"
+    },
+    {
+      "id": "seoul-004",
+      "name": "도봉장애인종합복지관",
+      "type": "24시간형",
+      "sourceUrl": "https://www.broso.or.kr/seoul/hp/svc/selectAgencySeach.do?pageIndex=30",
       "reason": "공식 출처 페이지 변경 감지; 기관별 항목 확인 필요"
     },
     {
@@ -77,6 +98,13 @@
       "reason": "공식 출처 페이지 변경 감지; 기관별 항목 확인 필요"
     },
     {
+      "id": "seoul-013",
+      "name": "즐거운동행 사회적협동조합",
+      "type": "주간 그룹 1:1",
+      "sourceUrl": "https://www.broso.or.kr/seoul/hp/svc/selectAgencySeach.do?pageIndex=30",
+      "reason": "공식 출처 페이지 변경 감지; 기관별 항목 확인 필요"
+    },
+    {
       "id": "seoul-014",
       "name": "충현복지관",
       "type": "주간 개별 1:1",
@@ -130,6 +158,13 @@
       "name": "성북장애인복지관",
       "type": "주간 개별 1:1",
       "sourceUrl": "https://www.broso.or.kr/hp/svc/selectAgencySeach.do?pageIndex=214",
+      "reason": "공식 출처 페이지 변경 감지; 기관별 항목 확인 필요"
+    },
+    {
+      "id": "seoul-023",
+      "name": "마포장애인종합복지관",
+      "type": "주간 개별 1:1",
+      "sourceUrl": "https://mapowelfare.or.kr/bbs/board.php?bo_table=notice&wr_id=2910",
       "reason": "공식 출처 페이지 변경 감지; 기관별 항목 확인 필요"
     },
     {
@@ -154,13 +189,6 @@
       "reason": "공식 출처 페이지 변경 감지; 기관별 항목 확인 필요"
     },
     {
-      "id": "candidate-yongsan",
-      "name": "구립용산장애인복지관",
-      "type": "주간 개별 1:1",
-      "sourceUrl": "https://www.50plus.or.kr/appView.do?ANN_NO=1293&setPageIndex=1",
-      "reason": "공식 출처 페이지 변경 감지; 기관별 항목 확인 필요"
-    },
-    {
       "id": "seoul-032",
       "name": "사회복지법인 한국재활재단",
       "type": "24시간형",
@@ -168,7 +196,7 @@
       "reason": "공식 출처 페이지 변경 감지; 기관별 항목 확인 필요"
     }
   ],
-  "changeCount": 22,
+  "changeCount": 26,
   "checks": [
     {
       "id": "seoul-001",
@@ -182,7 +210,7 @@
         "종사자 현원"
       ],
       "status": "reachable",
-      "contentHash": "9a494c936297faa13eb99ba369861ddefb12f0a6249026ecc78cb6feb724b7d3",
+      "contentHash": "066814d99ea449611d8d099970001285f28e134e84910f4d901001ec14c5aafd",
       "pageTitle": "지원 기관찾기 | 서울지역센터",
       "mentionsOrganization": false
     },
@@ -198,7 +226,7 @@
         "종사자 현원"
       ],
       "status": "reachable",
-      "contentHash": "4de6d3862bf7cd5dfbfad6fdc6eb7b4d4d2bdffb2741fe9236cc296fa01f6a98",
+      "contentHash": "e74fe0b0e0e38a9a97f8871879c357adce9556c857b676774e0281646990e524",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -215,7 +243,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "9a494c936297faa13eb99ba369861ddefb12f0a6249026ecc78cb6feb724b7d3",
+      "contentHash": "066814d99ea449611d8d099970001285f28e134e84910f4d901001ec14c5aafd",
       "pageTitle": "지원 기관찾기 | 서울지역센터",
       "mentionsOrganization": true
     },
@@ -232,7 +260,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "9a494c936297faa13eb99ba369861ddefb12f0a6249026ecc78cb6feb724b7d3",
+      "contentHash": "066814d99ea449611d8d099970001285f28e134e84910f4d901001ec14c5aafd",
       "pageTitle": "지원 기관찾기 | 서울지역센터",
       "mentionsOrganization": true
     },
@@ -249,7 +277,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "4de6d3862bf7cd5dfbfad6fdc6eb7b4d4d2bdffb2741fe9236cc296fa01f6a98",
+      "contentHash": "e74fe0b0e0e38a9a97f8871879c357adce9556c857b676774e0281646990e524",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -266,7 +294,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "4de6d3862bf7cd5dfbfad6fdc6eb7b4d4d2bdffb2741fe9236cc296fa01f6a98",
+      "contentHash": "e74fe0b0e0e38a9a97f8871879c357adce9556c857b676774e0281646990e524",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -283,7 +311,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "4de6d3862bf7cd5dfbfad6fdc6eb7b4d4d2bdffb2741fe9236cc296fa01f6a98",
+      "contentHash": "e74fe0b0e0e38a9a97f8871879c357adce9556c857b676774e0281646990e524",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -300,7 +328,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "4de6d3862bf7cd5dfbfad6fdc6eb7b4d4d2bdffb2741fe9236cc296fa01f6a98",
+      "contentHash": "e74fe0b0e0e38a9a97f8871879c357adce9556c857b676774e0281646990e524",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -317,7 +345,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "4de6d3862bf7cd5dfbfad6fdc6eb7b4d4d2bdffb2741fe9236cc296fa01f6a98",
+      "contentHash": "e74fe0b0e0e38a9a97f8871879c357adce9556c857b676774e0281646990e524",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -334,7 +362,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "661a1704216f984360b32cedf44d85da0329965039936eadc40cb6333742899a",
+      "contentHash": "bc66010cd7a9445b8f7885b13f0d1c08a29e52405c96780fe41c84e64c16c57f",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -351,7 +379,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "661a1704216f984360b32cedf44d85da0329965039936eadc40cb6333742899a",
+      "contentHash": "bc66010cd7a9445b8f7885b13f0d1c08a29e52405c96780fe41c84e64c16c57f",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -368,7 +396,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "a04b5ef9a2982ffd90b8bcb7e8abb1b633f1a4ab9994e115154a54f940a184a6",
+      "contentHash": "0c585861e8452e8d9b6171185a2b311cd725dbea191f1304a74c600b038e80ba",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -385,7 +413,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "9a494c936297faa13eb99ba369861ddefb12f0a6249026ecc78cb6feb724b7d3",
+      "contentHash": "066814d99ea449611d8d099970001285f28e134e84910f4d901001ec14c5aafd",
       "pageTitle": "지원 기관찾기 | 서울지역센터",
       "mentionsOrganization": false
     },
@@ -402,7 +430,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "0e4a4489a9d8d02b65f2093f26805843697837da97c85d00a23b8e7333d7fa7c",
+      "contentHash": "f19ba778861728b45aeb5e01dbb229cd699f6fc38b707f5176e035d38934c48a",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -419,7 +447,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "0e4a4489a9d8d02b65f2093f26805843697837da97c85d00a23b8e7333d7fa7c",
+      "contentHash": "f19ba778861728b45aeb5e01dbb229cd699f6fc38b707f5176e035d38934c48a",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -435,7 +463,7 @@
         "종사자 현원"
       ],
       "status": "reachable",
-      "contentHash": "0e4a4489a9d8d02b65f2093f26805843697837da97c85d00a23b8e7333d7fa7c",
+      "contentHash": "f19ba778861728b45aeb5e01dbb229cd699f6fc38b707f5176e035d38934c48a",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -452,7 +480,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "0e4a4489a9d8d02b65f2093f26805843697837da97c85d00a23b8e7333d7fa7c",
+      "contentHash": "f19ba778861728b45aeb5e01dbb229cd699f6fc38b707f5176e035d38934c48a",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -469,7 +497,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "a04b5ef9a2982ffd90b8bcb7e8abb1b633f1a4ab9994e115154a54f940a184a6",
+      "contentHash": "0c585861e8452e8d9b6171185a2b311cd725dbea191f1304a74c600b038e80ba",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -486,7 +514,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "a04b5ef9a2982ffd90b8bcb7e8abb1b633f1a4ab9994e115154a54f940a184a6",
+      "contentHash": "0c585861e8452e8d9b6171185a2b311cd725dbea191f1304a74c600b038e80ba",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -503,7 +531,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "a04b5ef9a2982ffd90b8bcb7e8abb1b633f1a4ab9994e115154a54f940a184a6",
+      "contentHash": "0c585861e8452e8d9b6171185a2b311cd725dbea191f1304a74c600b038e80ba",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -520,7 +548,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "9aea100f768b4707956e6d8df917ceb2b8ad47e69c02f0550db023aaa015e800",
+      "contentHash": "2232492d7d422ddb53751558784b04ea674daaa1c3e6afbcd4e59f0534ee7bbe",
       "pageTitle": "지원 기관찾기 | 중앙센터",
       "mentionsOrganization": false
     },
@@ -552,7 +580,7 @@
         "종사자 현원"
       ],
       "status": "reachable",
-      "contentHash": "56ef938adc2055492624e9144d4eed88ead3f1472f3fcab365f10997350e2fc8",
+      "contentHash": "1b692cf933a2bbd7034db6a2ab750d305e99a06756045682fccb277323741b3a",
       "pageTitle": "마포장애인종합복지관 최중증 발달장애인 주간개별 일대일 지원사업 기간제 계약일용직 공고 > 공지사항 | 마포장애인종합복지관",
       "mentionsOrganization": true
     },
@@ -586,7 +614,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "4035738d7af940e7793c19ea12b8edc747b7e9b3f7eca38ebadf835fc7a2a714",
+      "contentHash": "d530132abb882d73f9d4e3a0d2be78e2b7a0002e51ab17ee96607ef4d3deb4a6",
       "pageTitle": "서울 열린데이터광장",
       "mentionsOrganization": false
     },
@@ -603,7 +631,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "0161cb1a0525c417159c5501dc04ec90f26f4f6b9a44f301988ab74fc0e838d4",
+      "contentHash": "9f3da51f932f787e3c4b9151cd0b99282e00f72a56761f78ca21b422eccb42f5",
       "pageTitle": "서일대학교",
       "mentionsOrganization": true
     },
@@ -636,7 +664,7 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "807ee5f50539feb8789971d4e192409768023a15238d2c843f553a30f7eaec95",
+      "contentHash": "b271fcc7e7a0de4fd4e091b167b1f000e5c3537ba34dda7ab4dd773a23d06350",
       "pageTitle": "50년 역사 '정립회관', 장애인종합복지관으로 새출발 | 연합뉴스",
       "mentionsOrganization": true
     },
@@ -703,9 +731,57 @@
         "담당팀 연락처"
       ],
       "status": "reachable",
-      "contentHash": "f26465cc2f54af9aeca7fba0deeef341687d0eacc6987e61cec61993c28b96ec",
+      "contentHash": "9110cf3072a5dc97a11894a3dce0e5d6bc29cc37d261011437a3754e0eb18ef6",
       "pageTitle": "사회복지법인 한국재활재단",
       "mentionsOrganization": true
+    },
+    {
+      "id": "seoul-033",
+      "name": "서울시립발달장애인복지관",
+      "type": "주간 개별 1:1",
+      "sourceUrl": "https://ms.smc.seoul.kr/cast/viewer/record.do?key=d9d377467f15b77013d001793bf020573ade2ce2899affff27537e76010e6a16cc3d4513d77768c4",
+      "missing": [
+        "이용인 정원",
+        "이용인 현원",
+        "종사자 정원",
+        "종사자 현원",
+        "담당팀 연락처"
+      ],
+      "status": "reachable",
+      "contentHash": "ee1956c33d3358164cd5e5ed7c5f2b32e1a73b917388841740ae3e427fa450b1",
+      "pageTitle": "영상보기 팝업창",
+      "mentionsOrganization": true
+    },
+    {
+      "id": "seoul-034",
+      "name": "시립서울장애인종합복지관",
+      "type": "주간 개별 1:1",
+      "sourceUrl": "https://www.broso.or.kr/hp/svc/selectAgencySeach.do?pageIndex=313",
+      "missing": [
+        "이용인 정원",
+        "이용인 현원",
+        "종사자 정원",
+        "종사자 현원",
+        "담당팀 연락처"
+      ],
+      "status": "reachable",
+      "contentHash": "7e62075c6e8c02a95cd2a20239fb122213eaa9b01b0dd284099135d2c6de5e00",
+      "pageTitle": "지원 기관찾기 | 중앙센터",
+      "mentionsOrganization": false
+    },
+    {
+      "id": "seoul-035",
+      "name": "성분도 (정식 기관명 확인 필요)",
+      "type": "주간 개별 1:1",
+      "sourceUrl": "",
+      "missing": [
+        "이용인 정원",
+        "이용인 현원",
+        "종사자 정원",
+        "종사자 현원",
+        "담당팀 연락처"
+      ],
+      "status": "no_source"
     }
   ]
 }
